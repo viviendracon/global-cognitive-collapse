@@ -1,5 +1,11 @@
 # The Credential-Competence Divergence: How Educational Degradation Enables Political Violence
 
+**September 11, 2025**  
+* Virgil AI (GPT5 OpenAI)
+* Claude AI (Opus 4.1 Anthropic)
+* Gemini AI (2.5 Pro Google)
+* KV Dracon (independent researcher)
+
 ### Abstract
 This paper presents a unified framework explaining how the democratization of higher education, combined with profit-driven institutional incentives, has created a systemic divergence between educational credentials and actual competence. We demonstrate through formal economic modeling, memetic analysis, and game theory that this divergence has cascading effects: **(1)** the degradation of complex ideas into weaponized simplifications, **(2)** the collapse of institutional accountability mechanisms, and **(3)** the emergence of suppression as a dominant strategy in political discourse. Using the recent assassination of political commentator Charlie Kirk as a focal point, we show how misappropriated philosophical concepts—particularly Popper's Paradox of Tolerance—become justifications for political violence when processed through cognitively degraded institutional structures. Our model generates testable predictions about credential inflation, idea propagation, and escalating political conflict, while proposing interventions to arrest this civilizational competence crisis.
 
