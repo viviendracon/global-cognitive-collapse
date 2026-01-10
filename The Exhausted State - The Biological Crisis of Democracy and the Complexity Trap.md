@@ -5,7 +5,7 @@
 
 ---
 
-**Authors:** Beatrice [Surname], with collaborative contributions from Claude (Anthropic), Virgil (GPT 5.2), and Gemini (Google)
+**Authors:** Beatrice, with collaborative contributions from Claude (Anthropic), Virgil (GPT 5.2), and Gemini (Google)
 
 **Draft Version:** 2.0 (Final Draft for Review)  
 **Date:** January 2026
@@ -720,8 +720,6 @@ The USSR could build rockets and dams. It could not recognize that its agricultu
 
 The danger is not that authoritarianism is better. The danger is that cognitively impaired populations may *select* for it anyway, because it presents as more functional in the short term while its catastrophic failure modes remain invisible until too late.
 
-*[Figure 1: Network topology comparison showing democracy as a dense mesh network with bidirectional information flow (high-bandwidth, requires high S/N ratio) versus authoritarianism as a hub-and-spoke network with unidirectional flow (low-bandwidth, resilient to noise). Caption: "As cognitive capacity declines and noise increases, high-bandwidth democratic networks lose signal while low-bandwidth authoritarian networks maintain transmission."]*
-
 ### Chapter 8: Public Health as Constitutional Infrastructure
 
 If our analysis is correct, it demands a fundamental reconceptualization of public health policy. Environmental remediation and cognitive protection are not merely healthcare concerns. They are *constitutional infrastructure*—prerequisites for the continued possibility of self-governance.
@@ -755,8 +753,6 @@ We might even consider formal constitutional recognition of cognitive prerequisi
 A right to vote means little if environmental conditions preclude the cognitive capacity for informed voting. A right to participate in governance is hollow if the population lacks the biological substrate for participation.
 
 This is not as radical as it might appear. We already recognize that certain material conditions are prerequisites for rights to be meaningful. The right to vote implies access to polling places. The right to speech implies protection from violence. The recognition that cognitive capacity is also a prerequisite extends rather than revolutionizes existing jurisprudence.
-
-*[Figure 2: "Cognitive Insolvency" graph showing two lines over time—one representing "Cognitive Demand" (complexity of governance) rising exponentially, one representing "Cognitive Supply" (population capacity) declining. The lines cross at a point labeled "Insolvency Threshold" around present day. Caption: "When the cognitive demands of governance exceed the cognitive capacity of the population, democratic self-governance becomes structurally impossible."]*
 
 ### Chapter 9: The Exit Paths
 
@@ -824,8 +820,6 @@ Yet this path seems to us most consistent with preserving meaningful self-govern
 Which path is actually available depends on factors beyond prediction. Some combination of all three may emerge. Some systems may be too sedimented for reform and require catastrophic failure before rebuild is possible. Others may find positive gradients through local experimentation.
 
 What seems clear is that *the status quo is not sustainable*. The status quo is a slow selection event against democracy itself. If we do not address the biological prerequisites of self-governance, we will lose self-governance—not through conquest or coup, but through the quiet erosion of the capacity it requires.
-
-*[Figure 3: "Sedimentary Policy Stack" showing layers like geological strata—bottom layer labeled "1950s: Clean Architecture" (solid, coherent), middle layers showing increasing fragmentation and patching through decades, top layer labeled "2020s: Meta-patches on patches" (chaotic, incoherent). Caption: "Each generation deposits policy layers it cannot fully understand, building on foundations it cannot see."]*
 
 ---
 
@@ -979,30 +973,6 @@ The choice is ours. For now.
 ### Algorithmic Amplification
 - BSE working paper on ranking and misinformation
 - Studies on social media and polarization
-
----
-
-## APPENDIX A: Formal Model Specification
-
-[Mathematical details of the voter capacity model, including algorithmic amplification parameter α and trust-verify threshold τ, simulation parameters, and sensitivity analysis to be included in final version]
-
-## APPENDIX B: Simulation Code
-
-[Python implementation of coalition formation dynamics under varying ε, ρ, γ, and α parameters]
-
-## APPENDIX C: Data Sources
-
-[Compilation of exposure databases and political stability metrics for empirical testing]
-
-## APPENDIX D: Proposed Empirical Tests
-
-[Detailed specification of falsification criteria and study designs]
-
-## APPENDIX E: Visualization Specifications
-
-[Technical specifications for Figures 1-3 referenced in text]
-
----
 
 *Final draft prepared for collaborative review. This paper represents a synthesis of human and artificial intelligence working in cognitive partnership—itself an instantiation of Exit Path C.*
 
