@@ -77,11 +77,11 @@ $$
 
 The agent dissents when p exceeds the threshold
 
-```latex
+$$
 p^{*} = \frac{b + L_F}{\delta^{\tau}\alpha V - L_S + L_F}
-```
+$$
 
-If the success branch δ^τ αV − L\_S does not exceed b, then p\* is at least 1 and no evidence makes dissent privately worthwhile. Three features of real institutions push toward that region. The share α is small because the gains from a correction spill over to others. The lag τ is long for novel work: highly novel papers show no citation advantage in windows of three years or less ([Wang et al. 2017](https://doi.org/10.1016/j.respol.2017.06.006)). And debt lowers δ, because a borrower facing near-term repayment discounts distant rewards heavily, as the effects of loans on early career choice suggest ([Rothstein and Rouse 2011](https://doi.org/10.1016/j.jpubeco.2010.09.015)).
+If the success branch $δ^τ αV − L\_S$ does not exceed b, then p\* is at least 1 and no evidence makes dissent privately worthwhile. Three features of real institutions push toward that region. The share α is small because the gains from a correction spill over to others. The lag τ is long for novel work: highly novel papers show no citation advantage in windows of three years or less ([Wang et al. 2017](https://doi.org/10.1016/j.respol.2017.06.006)). And debt lowers δ, because a borrower facing near-term repayment discounts distant rewards heavily, as the effects of loans on early career choice suggest ([Rothstein and Rouse 2011](https://doi.org/10.1016/j.jpubeco.2010.09.015)).
 
 The penalty for success has a sharper implication. Suppose incumbents' losses scale with the size of the correction, L\_S = λV. The success branch becomes V(δ^τ α − λ). When λ exceeds δ^τ α, a larger correction is *less* attractive to pursue, so the system suppresses its most valuable challenges first. Debt and recognition lag both shrink δ^τ α and so widen this region. We call λ > δ^τ α the suppression condition.
 
