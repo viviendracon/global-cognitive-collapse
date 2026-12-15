@@ -75,7 +75,7 @@ $$
 \pi_O = b \qquad \pi_H = p\,(\delta^{\tau}\alpha V - L_S) - (1-p)\,L_F
 $$
 
-The agent dissents when p exceeds the threshold
+The agent dissents when $p$ exceeds the threshold
 
 $$
 p^{*} = \frac{b + L_F}{\delta^{\tau}\alpha V - L_S + L_F}
@@ -106,25 +106,25 @@ An orthodoxy can survive a false belief when any of these is weak. Incidence is 
 
 ### 3.4 Two stocks of innovation debt
 
-The incentive wedge between social and private payoffs is not itself a loss: a valuable project may go ahead despite a wedge. The loss is the flow of investigations with positive social value and negative private value. For candidate investigations i arriving at time t:
+The incentive wedge between social and private payoffs is not itself a loss: a valuable project may go ahead despite a wedge. The loss is the flow of investigations with positive social value and negative private value. For candidate investigations $i$ arriving at time $t$:
 
-```latex
+$$
 F(t) = \sum_i \big[\Delta_i^{S}(t)\big]_{+}\;\mathbf{1}\{\Delta_i^{P}(t) < 0\}
-```
+$$
 
-This flow feeds two stocks with different dynamics. **Discovery debt** D\_d is the value of lines of work never pursued; it may depreciate as opportunities are overtaken, or appreciate as new tools make them cheaper. **Correction debt** D\_c is the cost of errors that later work builds on; it compounds at the rate r at which dependent work accumulates. G(t) is the rate at which new errors are embedded, and R terms are repayment through discovery, correction or reform.
+This flow feeds two stocks with different dynamics. **Discovery debt** $D\_d$ is the value of lines of work never pursued; it may depreciate as opportunities are overtaken, or appreciate as new tools make them cheaper. **Correction debt** $D\_c$ is the cost of errors that later work builds on; it compounds at the rate $r$ at which dependent work accumulates. $G(t)$ is the rate at which new errors are embedded, and $R$ terms are repayment through discovery, correction or reform.
 
-```latex
+$$
 \frac{dD_d}{dt} = F(t) - \kappa\,D_d - R_d(t) \qquad \frac{dD_c}{dt} = G(t) + r(t)\,D_c - R_c(t)
-```
+$$
 
-The sign of κ is an empirical question. Correction debt is the stock that compounds, and it is the one the replication crisis makes visible.
+The sign of $κ$ is an empirical question. Correction debt is the stock that compounds, and it is the one the replication crisis makes visible.
 
 ### 3.5 Effective validator independence
 
-Plurality protects dissent only if validators err independently. For N validators whose errors share a pairwise correlation ρ, the variance of their average judgment equals that of N/(1 + (N − 1)ρ) independent validators, which approaches 1/ρ however large N becomes.
+Plurality protects dissent only if validators err independently. For $N$ validators whose errors share a pairwise correlation $ρ$, the variance of their average judgment equals that of $N/(1 + (N − 1)ρ)$ independent validators, which approaches $1/ρ$ however large $N$ becomes.
 
-Averaging is not the right statistic for an escape valve, however. A dissenter needs one validator to accept a correct challenge that the others reject. We model each validator's judgment as a shared component plus an individual one, with correlation ρ, and set each validator's chance of accepting a correct challenge alone at 5%. The probability that at least one of N accepts is then computed numerically.
+Averaging is not the right statistic for an escape valve, however. A dissenter needs one validator to accept a correct challenge that the others reject. We model each validator's judgment as a shared component plus an individual one, with correlation $ρ$, and set each validator's chance of accepting a correct challenge alone at 5%. The probability that at least one of $N$ accepts is then computed numerically.
 
 | Error correlation ρ | Effective N for averaging, N = 100 | P(at least one accepts), N = 10 | N = 100 | N = 1,000 |
 | --- | --- | --- | --- | --- |
@@ -134,7 +134,7 @@ Averaging is not the right statistic for an escape valve, however. A dissenter n
 | 0.75 | 1.3 | 0.17 | 0.33 | 0.49 |
 | 0.9 | 1.1 | 0.12 | 0.19 | 0.26 |
 
-With correlation 0.5, a hundred validators offer a correct dissenter a 56% chance of one acceptance, against 99% if they were independent; at 0.9, a thousand validators offer 26%. The figures depend on the assumed 5% base rate and the one-factor structure, and are illustrations of the mechanism, not estimates. The policy lesson is that plurality is bought by lowering ρ (independent funding, training, methods and incentives), not by multiplying institutions that share them.
+With correlation 0.5, a hundred validators offer a correct dissenter a 56% chance of one acceptance, against 99% if they were independent; at 0.9, a thousand validators offer 26%. The figures depend on the assumed 5% base rate and the one-factor structure, and are illustrations of the mechanism, not estimates. The policy lesson is that plurality is bought by lowering $ρ$ (independent funding, training, methods and incentives), not by multiplying institutions that share them.
 
 ### 3.6 The five conditions
 
