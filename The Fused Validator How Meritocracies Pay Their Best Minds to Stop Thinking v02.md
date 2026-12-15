@@ -69,7 +69,7 @@ When one institution certifies truth, allocates security and confers status, dis
 
 ### 3.1 The payoff to dissent
 
-An agent chooses between orthodox work with a reliable payoff b and a challenge to a foundational assumption. The challenge succeeds with probability p and is worth V to society, of which the agent captures a share α. Recognition of success arrives after a lag τ and is discounted at a per-period factor δ. Failure costs the agent L\_F. Success also carries a cost L\_S: a correction devalues the publications, specializations and standing of those invested in the old view, and they control part of the dissenter's career.
+An agent chooses between orthodox work with a reliable payoff $b$ and a challenge to a foundational assumption. The challenge succeeds with probability $p$ and is worth $V$ to society, of which the agent captures a share $α$. Recognition of success arrives after a lag $τ$ and is discounted at a per-period factor $δ$. Failure costs the agent $L\_F$. Success also carries a cost $L\_S$: a correction devalues the publications, specializations and standing of those invested in the old view, and they control part of the dissenter's career.
 
 $$
 \pi_O = b \qquad \pi_H = p\,(\delta^{\tau}\alpha V - L_S) - (1-p)\,L_F
